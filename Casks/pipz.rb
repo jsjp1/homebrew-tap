@@ -1,6 +1,6 @@
 cask "pipz" do
   version "1.5.1"
-  sha256 "2276b00552854f97ff0505b80b2b8cc4bf871f23895d10bd8339cad68b5218b8"
+  sha256 "d93731255c4c1205d1c13ebebf12860b85c8331353c3737c5520ddd42b7d5569"
 
   url "https://getpipz.com/downloads/apple-silicon/Pipz.dmg?v=#{version}"
   name "PipZ"
